@@ -80,7 +80,7 @@ docs/
 ├── .vitepress/        # VitePress 配置与自定义主题（含点读按钮组件）
 ├── english/           # 英文站点介绍
 ├── exam/              # 考点分析、速背版、考点预测
-│   └── 真题/          # 2010-2025 历年真题
+│   └── papers/        # 2010-2025 英文历年真题（中文卷在 docs/zh/exam/真题/）
 ├── public/            # logo 与 favicon
 ├── topic/             # 11 篇专题与总览
 ├── review/            # 结构审计报告
